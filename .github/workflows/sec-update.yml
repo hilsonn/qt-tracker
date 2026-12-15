@@ -19,7 +19,7 @@ jobs:
       - run: pip install matplotlib
       - name: Pull SEC filings and rebuild the database
         env:
-          SEC_USER_AGENT: "hillson hfbhung@gmail.com"
+            SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
         run: python update.py | tee run_summary.json
       - name: Redraw charts
         run: |
