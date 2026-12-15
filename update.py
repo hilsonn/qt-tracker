@@ -85,7 +85,9 @@ def fetch_companyfacts(cik: int, offline: bool) -> dict | None:
     path = CACHE / f"cf_{cik}.json"
     fresh = path.exists() and dt.date.fromtimestamp(path.stat().st_mtime) == dt.date.today()
     if not offline and not fresh:
-        ua = os.environ.get("SEC_USER_AGENT", "hillson hfbhung@gmail.com")
+        ua = os.environ.get("SEC_USER_AGENT")
+        if not ua:
+            raise SystemExit("Set SEC_USER_AGENT to \"Your Name your@email\" (SEC requires a contact), or run with --offline.")
         url = f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json"
         req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept-Encoding": "identity"})
         try:

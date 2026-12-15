@@ -7,7 +7,7 @@ The work is split in two:
 
 To keep the two jobs from conflicting, they touch different files: Actions commits only `quantum_tracker.db` and `out/`; the Claude run commits only `roadmaps/`, `data/manual/` and docs. The Claude run may rebuild the database locally to check its work, but runs `git checkout -- quantum_tracker.db out` before committing.
 
-1. `pip install matplotlib`, then `SEC_USER_AGENT="hillson hfbhung@gmail.com" python update.py`. Read the JSON summary it prints.
+1. `pip install matplotlib`, then `python update.py` with `SEC_USER_AGENT` set (GitHub Actions reads it from the repo secret of the same name; the Claude run gets it from its task prompt). Read the JSON summary it prints.
 2. For any company whose `changes` show a new quarter, or any company with filer_type `foreign` (Xanadu), search for that quarter's press release and add what XBRL lacks to a new `data/manual/<today>.json`: Xanadu's revenue, operating income, net income, operating cash flow, capex, cash, R&D; plus bookings, backlog, RPO and capex wherever the company reports them outside XBRL. Every fact needs `source_ref` (the URL) and `filed`.
 3. Record any new or changed revenue guidance in the same file's `guidance` list, with its issue date.
 4. Add a `market` snapshot for each of the seven tickers (price, market cap, basis, source URL). For QNT, use market cap across all share classes.
