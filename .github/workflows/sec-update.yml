@@ -3,10 +3,18 @@ name: Weekly SEC update
 on:
   schedule:
     - cron: "17 6 * * 0"   # Sundays 06:17 UTC
+  push:
+    branches: [main]        # redeploy the site when roadmaps or data change
   workflow_dispatch: {}     # run by hand from the Actions tab
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   update:
@@ -36,3 +44,24 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add -A quantum_tracker.db out
           git diff --cached --quiet || (git commit -m "Weekly SEC update $(date -u +%F)" && git push)
+      - name: Assemble site
+        run: |
+          mkdir -p _site/roadmaps _site/charts
+          cp out/dashboard.html _site/index.html
+          cp out/*.png _site/charts/
+          cp roadmaps/*.json _site/roadmaps/
+          cp quantum_tracker.db _site/
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
