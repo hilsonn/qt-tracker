@@ -1,0 +1,63 @@
+{
+  "company": "Quantum Computing Inc",
+  "ticker": "QUBT",
+  "modality": "photonic (TFLN)",
+  "as_of": "2026-12-15",
+  "roadmap_page": null,
+  "milestones": [
+    {
+      "id": "qubt-2026-acquisitions",
+      "target": "2026-H1",
+      "achieved_on": null,
+      "status": "achieved",
+      "category": "commercial",
+      "title": "Acquired Luminar Semiconductor, NuCrypt, NHanced (~$180M cash)",
+      "metrics": {},
+      "source": "https://www.nasdaq.com/articles/qubt-bets-scale-rising-costs-weigh-profitability",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2026-H1",
+          "status": "achieved"
+        }
+      ]
+    },
+    {
+      "id": "qubt-2026-q4-dirac3s",
+      "target": "2026-Q4",
+      "achieved_on": null,
+      "status": "planned",
+      "category": "product",
+      "title": "Dirac-3S first customer shipment (up to 9,980 variables)",
+      "metrics": {},
+      "source": "https://www.zacks.com/stock/news/3027443/qubt-q3-earnings-call-focuses-on-commercial-growth-scaling",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2026-Q4",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "qubt-fab2",
+      "target": null,
+      "achieved_on": null,
+      "status": "planned",
+      "category": "manufacturing",
+      "title": "FAB 2 build-out, $70-80M investment (no date given)",
+      "metrics": {},
+      "source": "https://zacks.com/stock/news/3027443/qubt-q3-earnings-call-focuses-on-commercial-growth-scaling",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": null,
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}

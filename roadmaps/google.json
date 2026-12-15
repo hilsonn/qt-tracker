@@ -1,0 +1,166 @@
+{
+  "company": "Google Quantum AI",
+  "ticker": "GOOGL",
+  "modality": "superconducting",
+  "as_of": "2026-12-15",
+  "roadmap_page": "https://quantumai.google/roadmap",
+  "milestones": [
+    {
+      "id": "goog-m1-beyond-classical",
+      "target": "2019-10",
+      "achieved_on": "2019-10",
+      "status": "achieved",
+      "category": "hardware",
+      "title": "Milestone 1: beyond-classical computation (Sycamore)",
+      "metrics": {},
+      "source": "https://blog.google/technology/research/google-willow-quantum-chip/?authuser=3",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2019-10",
+          "status": "achieved"
+        }
+      ]
+    },
+    {
+      "id": "goog-m2-qec-prototype",
+      "target": "2023",
+      "achieved_on": null,
+      "status": "achieved",
+      "category": "error_correction",
+      "title": "Milestone 2: error-correction prototype",
+      "metrics": {},
+      "source": "https://quantumai.google/roadmap",
+      "verified": false,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2023",
+          "status": "achieved"
+        }
+      ],
+      "note": "date from memory; confirm"
+    },
+    {
+      "id": "goog-willow",
+      "target": "2024-12-09",
+      "achieved_on": "2024-12-09",
+      "status": "achieved",
+      "category": "error_correction",
+      "title": "Willow: 105 qubits, below-threshold error correction",
+      "metrics": {
+        "physical_qubits": 105
+      },
+      "source": "https://blog.google/technology/research/google-willow-quantum-chip/?hl=es-419",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2024-12-09",
+          "status": "achieved"
+        }
+      ]
+    },
+    {
+      "id": "goog-verifiable-advantage",
+      "target": "2025-10",
+      "achieved_on": null,
+      "status": "achieved",
+      "category": "hardware",
+      "title": "First verifiable quantum advantage on Willow (99.88% entangling-gate fidelity)",
+      "metrics": {
+        "physical_qubits": 105,
+        "two_qubit_fidelity": 0.9988
+      },
+      "source": "https://blog.google/technology/research/quantum-hardware-verifiable-advantage/",
+      "verified": false,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2025-10",
+          "status": "achieved"
+        }
+      ],
+      "note": "month from memory; confirm"
+    },
+    {
+      "id": "goog-m3-long-lived-logical",
+      "target": null,
+      "achieved_on": null,
+      "status": "planned",
+      "category": "error_correction",
+      "title": "Milestone 3: long-lived logical qubit (~1e-6 error)",
+      "metrics": {
+        "logical_error_rate": 1e-06
+      },
+      "source": "https://quantumai.google/roadmap",
+      "verified": false,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": null,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "goog-m4-logical-gate",
+      "target": null,
+      "achieved_on": null,
+      "status": "planned",
+      "category": "error_correction",
+      "title": "Milestone 4: logical gate",
+      "metrics": {},
+      "source": "https://quantumai.google/roadmap",
+      "verified": false,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": null,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "goog-m5-scale-up",
+      "target": null,
+      "achieved_on": null,
+      "status": "planned",
+      "category": "error_correction",
+      "title": "Milestone 5: engineering scale-up (~100 logical qubits)",
+      "metrics": {
+        "logical_qubits": 100
+      },
+      "source": "https://quantumai.google/roadmap",
+      "verified": false,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": null,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "goog-m6-large-ec",
+      "target": null,
+      "achieved_on": null,
+      "status": "planned",
+      "category": "error_correction",
+      "title": "Milestone 6: large error-corrected quantum computer (~1M physical qubits)",
+      "metrics": {
+        "physical_qubits": 1000000
+      },
+      "source": "https://quantumai.google/roadmap",
+      "verified": false,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": null,
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}

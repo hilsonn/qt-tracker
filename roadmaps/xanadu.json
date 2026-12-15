@@ -1,0 +1,85 @@
+{
+  "company": "Xanadu Quantum Technologies",
+  "ticker": "XNDU",
+  "modality": "photonic",
+  "as_of": "2026-12-15",
+  "roadmap_page": null,
+  "milestones": [
+    {
+      "id": "xndu-2026-listing",
+      "target": "2026-Q1",
+      "achieved_on": null,
+      "status": "achieved",
+      "category": "funding",
+      "title": "Listed on Nasdaq and TSX via Crane Harbor SPAC",
+      "metrics": {},
+      "source": "https://finance.yahoo.com/sectors/technology/articles/xanadu-revenue-climbs-4x-quantum-152853198.html",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2026-Q1",
+          "status": "achieved"
+        }
+      ]
+    },
+    {
+      "id": "xndu-2026-equity-line",
+      "target": "2026-05",
+      "achieved_on": "2026-05",
+      "status": "achieved",
+      "category": "funding",
+      "title": "$300M standby equity purchase agreement with Yorkville",
+      "metrics": {
+        "funding_usd": 300000000.0
+      },
+      "source": "https://quantumcomputingreport.com/xanadu-reports-q2-2026-financial-results-312-8m-cash-position-67-2m-raised-via-atm-facility-and-albany-expansion/amp/",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2026-05",
+          "status": "achieved"
+        }
+      ]
+    },
+    {
+      "id": "xndu-2026-sovereign",
+      "target": "2026-11",
+      "achieved_on": "2026-11",
+      "status": "achieved",
+      "category": "funding",
+      "title": "~$150M sovereign funding formalized (talks for up to ~$285M)",
+      "metrics": {
+        "funding_usd": 150000000.0
+      },
+      "source": "https://quantumcomputingreport.com/xanadu-reports-q3-2026-results-with-286m-cash-balance-and-expanding-rd-commitments/",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2026-11",
+          "status": "achieved"
+        }
+      ]
+    },
+    {
+      "id": "xndu-2030-qdc",
+      "target": "2030",
+      "achieved_on": null,
+      "status": "planned",
+      "category": "hardware",
+      "title": "Quantum data center (company says 2029-2030)",
+      "metrics": {},
+      "source": "https://finance.yahoo.com/sectors/technology/articles/xanadu-revenue-climbs-4x-quantum-152853198.html",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2030",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}

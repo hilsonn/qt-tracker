@@ -1,0 +1,34 @@
+{
+  "_comment": "Numbers not available as SEC XBRL. One file per run; later files override earlier ones for the same key. SEC numbers win over these when both exist.",
+  "facts": [
+    {"ticker": "XNDU", "period_end": "2026-06-30", "metric": "revenue", "value": 1510000, "source_ref": "https://quantumcomputingreport.com/xanadu-reports-q2-2026-financial-results-312-8m-cash-position-67-2m-raised-via-atm-facility-and-albany-expansion/amp/", "filed": "2026-08-05"},
+    {"ticker": "XNDU", "period_end": "2026-06-30", "metric": "operating_income", "value": -29990000, "source_ref": "https://quantumcomputingreport.com/xanadu-reports-q2-2026-financial-results-312-8m-cash-position-67-2m-raised-via-atm-facility-and-albany-expansion/amp/", "filed": "2026-08-05"},
+    {"ticker": "XNDU", "period_end": "2026-06-30", "metric": "net_income", "value": -42050000, "source_ref": "https://quantumcomputingreport.com/xanadu-reports-q2-2026-financial-results-312-8m-cash-position-67-2m-raised-via-atm-facility-and-albany-expansion/amp/", "filed": "2026-08-05"},
+    {"ticker": "XNDU", "period_end": "2026-06-30", "metric": "cash", "value": 312780000, "source_ref": "https://finviz.com/news/377900/xanadu-announces-second-quarter-2026-results", "filed": "2026-08-05"},
+    {"ticker": "XNDU", "period_end": "2026-06-30", "metric": "capex", "value": 6400000, "source_ref": "https://quantumcomputingreport.com/xanadu-reports-q2-2026-financial-results-312-8m-cash-position-67-2m-raised-via-atm-facility-and-albany-expansion/amp/", "filed": "2026-08-05"},
+    {"ticker": "XNDU", "period_end": "2026-09-30", "metric": "revenue", "value": 1305000, "source_ref": "https://quantumcomputingreport.com/xanadu-reports-q3-2026-results-with-286m-cash-balance-and-expanding-rd-commitments/", "filed": "2026-11-11"},
+    {"ticker": "XNDU", "period_end": "2026-09-30", "metric": "net_income", "value": -32196000, "source_ref": "https://quantumcomputingreport.com/xanadu-reports-q3-2026-results-with-286m-cash-balance-and-expanding-rd-commitments/", "filed": "2026-11-11"},
+    {"ticker": "XNDU", "period_end": "2026-09-30", "metric": "rd_expense", "value": 25560000, "source_ref": "https://quantumcomputingreport.com/xanadu-reports-q3-2026-results-with-286m-cash-balance-and-expanding-rd-commitments/", "filed": "2026-11-11"},
+    {"ticker": "XNDU", "period_end": "2026-09-30", "metric": "cash", "value": 286473000, "source_ref": "https://finviz.com/news/421289/xanadu-announces-third-quarter-2026-results", "filed": "2026-11-11"},
+    {"ticker": "XNDU", "period_end": "2026-09-30", "metric": "capex", "value": 8400000, "source_ref": "https://quantumcomputingreport.com/xanadu-reports-q3-2026-results-with-286m-cash-balance-and-expanding-rd-commitments/", "filed": "2026-11-11"},
+    {"ticker": "INFQ", "period_end": "2026-09-30", "metric": "capex", "value": 5200000, "source_ref": "https://www.earningswhispers.com/article/INFQ/2611163109", "filed": "2026-11-16"},
+    {"ticker": "INFQ", "period_end": "2026-09-30", "metric": "rpo", "value": 51200000, "source_ref": "https://www.zacks.com/stock/news/3031121", "filed": "2026-11-16"},
+    {"ticker": "QBTS", "period_end": "2026-09-30", "metric": "bookings", "value": 1900000, "source_ref": "https://www.quiverquant.com/news/D-Wave+Reports+%244.5+Million+Third-Quarter+Revenue%2C+Up+21%25", "filed": "2026-11-10"},
+    {"ticker": "QUBT", "period_end": "2026-09-30", "metric": "backlog", "value": 39100000, "source_ref": "https://www.quiverquant.com/news/Quantum+Computing+QUBT+Reports+%249.5+Million+Third-Quarter+Revenue", "filed": "2026-11-09"}
+  ],
+  "guidance": [
+    {"ticker": "IONQ", "recorded_on": "2026-11-05", "period": "FY2026", "metric": "revenue", "low": 505000000, "high": 515000000, "source_url": "https://investors.ionq.com/news/news-details/2026/IonQ-Announces-Record-3Q26-Revenues-and-Raises-FY2026-Guidance-to-505---515-Million-as-Backlog-Grows-to-1-2-Billion/", "note": "raised from $450-460M"},
+    {"ticker": "QNT", "recorded_on": "2026-11-05", "period": "FY2026", "metric": "revenue", "low": 31000000, "high": 34000000, "source_url": "https://macaubusiness.com/quantinuum-reports-third-quarter-2026-results-and-raises-full-year-revenue-outlook/", "note": "raised from $28-32M; FY2027 target >100% growth"},
+    {"ticker": "RGTI", "recorded_on": "2026-11-10", "period": "FY2026", "metric": "revenue", "low": 20000000, "high": 20000000, "source_url": "https://www.hpcwire.com/off-the-wire/rigetti-releases-q3-2026-financial-results-reports-improved-fidelity-on-108-qubit-system/", "note": "approximately $20M; assumes C-DAC acceptance in Q4"},
+    {"ticker": "INFQ", "recorded_on": "2026-11-16", "period": "FY2026", "metric": "revenue", "low": 45100000, "high": 45100000, "source_url": "https://www.benzinga.com/node/63323586", "note": "maintained"}
+  ],
+  "market": [
+    {"ticker": "IONQ", "date": "2026-12-04", "price": 34.64, "market_cap": 14870000000, "basis": "filing-backed shares x price", "source_url": "https://quantummarketcap.com/rankings"},
+    {"ticker": "QNT", "date": "2026-12-04", "price": 56.15, "market_cap": 14760000000, "basis": "all share classes incl. Honeywell's unlisted shares", "source_url": "https://quantummarketcap.com/rankings"},
+    {"ticker": "RGTI", "date": "2026-12-04", "price": 12.03, "market_cap": 4120000000, "basis": "filing-backed shares x price", "source_url": "https://quantummarketcap.com/rankings"},
+    {"ticker": "QBTS", "date": "2026-12-04", "price": 10.64, "market_cap": 4040000000, "basis": "filing-backed shares x price", "source_url": "https://quantummarketcap.com/rankings"},
+    {"ticker": "INFQ", "date": "2026-12-03", "price": 9.18, "market_cap": 2080000000, "basis": "filing-backed shares x price", "source_url": "https://quantummarketcap.com/rankings/top-quantum-computing-stocks-by-market-cap"},
+    {"ticker": "QUBT", "date": "2026-12-04", "price": 6.00, "market_cap": 1360000000, "basis": "Finviz", "source_url": "https://finviz.com/stock?t=QUBT"},
+    {"ticker": "XNDU", "date": "2026-12-04", "price": 2.83, "market_cap": 875180000, "basis": "315.38M shares x price (Morningstar)", "source_url": "https://www.morningstar.com/stocks/xnas/xndu/quote"}
+  ]
+}

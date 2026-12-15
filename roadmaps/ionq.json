@@ -1,0 +1,133 @@
+{
+  "company": "IonQ",
+  "ticker": "IONQ",
+  "modality": "trapped-ion",
+  "as_of": "2026-12-15",
+  "roadmap_page": "https://ionq.com/roadmap",
+  "milestones": [
+    {
+      "id": "ionq-2025-tempo",
+      "target": "2025",
+      "achieved_on": null,
+      "status": "achieved",
+      "category": "hardware",
+      "title": "Tempo development systems, ~100 physical qubits",
+      "metrics": {
+        "physical_qubits": 100
+      },
+      "source": "https://www.ionq.com/blog/ionqs-accelerated-roadmap-turning-quantum-ambition-into-reality",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2025",
+          "status": "achieved"
+        }
+      ],
+      "note": "Q3 2026 results cite global Tempo deployments"
+    },
+    {
+      "id": "ionq-2026-256-demo",
+      "target": "2026",
+      "achieved_on": null,
+      "status": "planned",
+      "category": "hardware",
+      "title": "Demonstrate a 256-qubit device with electronic qubit control",
+      "metrics": {
+        "physical_qubits": 256
+      },
+      "source": "https://www.nasdaq.com/articles/ionqs-quantum-roadmap-and-foundry-strategy-through-2030",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2026",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "ionq-2027-superion-deliveries",
+      "target": "2027",
+      "achieved_on": null,
+      "status": "planned",
+      "category": "product",
+      "title": "Superion 256 customer deliveries",
+      "metrics": {
+        "physical_qubits": 256
+      },
+      "source": "https://finviz.com/news/389519/ionq-launches-superion-product-line-industry-leading-upgradeable-platform-designed-to-scale-manufacturable-fault-tolerant-quantum-computing",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2027",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "ionq-2027-10k-chip",
+      "target": "2027",
+      "achieved_on": null,
+      "status": "planned",
+      "category": "hardware",
+      "title": "10,000 physical qubits on a single chip",
+      "metrics": {
+        "physical_qubits": 10000
+      },
+      "source": "https://ionq.com/roadmap",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2027",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "ionq-2028-module",
+      "target": "2028",
+      "achieved_on": null,
+      "status": "planned",
+      "category": "error_correction",
+      "title": "Two-chip module, ~20,000 physical and ~1,600 logical qubits",
+      "metrics": {
+        "physical_qubits": 20000,
+        "logical_qubits": 1600
+      },
+      "source": "https://postquantum.com/quantum-computing-companies/ionq/",
+      "verified": false,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2028",
+          "status": "planned"
+        }
+      ],
+      "note": "secondary source; confirm on ionq.com/roadmap"
+    },
+    {
+      "id": "ionq-2030-2m",
+      "target": "2030",
+      "achieved_on": null,
+      "status": "planned",
+      "category": "error_correction",
+      "title": "2,000,000 physical and 80,000 logical qubits",
+      "metrics": {
+        "physical_qubits": 2000000,
+        "logical_qubits": 80000
+      },
+      "source": "https://ionq.com/roadmap",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2030",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}

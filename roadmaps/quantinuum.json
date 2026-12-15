@@ -1,0 +1,123 @@
+{
+  "company": "Quantinuum",
+  "ticker": "QNT",
+  "modality": "trapped-ion",
+  "as_of": "2026-12-15",
+  "roadmap_page": null,
+  "milestones": [
+    {
+      "id": "qnt-2025-helios",
+      "target": "2025-11",
+      "achieved_on": null,
+      "status": "achieved",
+      "category": "hardware",
+      "title": "Helios system launched",
+      "metrics": {},
+      "source": "https://quantumcomputingreport.com/quantinuum-reports-q3-2026-results-revenue-soars-233-to-9-1m-full-year-outlook-raised-and-back-to-back-logical-fidelity-records/",
+      "verified": false,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2025-11",
+          "status": "achieved"
+        }
+      ],
+      "note": "launch month from memory; confirm"
+    },
+    {
+      "id": "qnt-2026-logical-fidelity",
+      "target": "2026-10",
+      "achieved_on": "2026-10",
+      "status": "achieved",
+      "category": "error_correction",
+      "title": "99.9995% logical fidelity on Helios",
+      "metrics": {
+        "logical_fidelity": 0.999995
+      },
+      "source": "https://www.kosmo.com.my/?p=1036563",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2026-10",
+          "status": "achieved"
+        }
+      ]
+    },
+    {
+      "id": "qnt-2026-realtime-decoding",
+      "target": "2026-12",
+      "achieved_on": "2026-12",
+      "status": "achieved",
+      "category": "error_correction",
+      "title": "Real-time error correction demonstrated on Helios",
+      "metrics": {},
+      "source": "https://www.fool.com/coverage/market-movers/2026/12/04/why-quantinuum-stock-surged-65-this-week/",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2026-12",
+          "status": "achieved"
+        }
+      ]
+    },
+    {
+      "id": "qnt-2027-sol-assembly",
+      "target": "2027-Q1",
+      "achieved_on": null,
+      "status": "planned",
+      "category": "hardware",
+      "title": "Sol integration and assembly",
+      "metrics": {},
+      "source": "https://www.kosmo.com.my/?p=1036563",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2027-Q1",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "qnt-2027-sol",
+      "target": "2027-H2",
+      "achieved_on": null,
+      "status": "planned",
+      "category": "error_correction",
+      "title": "Sol: toward 100 logical qubits at 1e-5 logical error rate",
+      "metrics": {
+        "logical_qubits": 100,
+        "logical_error_rate": 1e-05
+      },
+      "source": "https://www.kosmo.com.my/?p=1036563",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2027-H2",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "qnt-2029-apollo",
+      "target": "2029",
+      "achieved_on": null,
+      "status": "planned",
+      "category": "error_correction",
+      "title": "Apollo: universal, fully fault-tolerant system",
+      "metrics": {},
+      "source": "https://www.kosmo.com.my/?p=1036563",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2029",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}

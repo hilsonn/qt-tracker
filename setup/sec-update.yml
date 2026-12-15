@@ -1,0 +1,36 @@
+name: Weekly SEC update
+
+on:
+  schedule:
+    - cron: "17 6 * * 0"   # Sundays 06:17 UTC
+  workflow_dispatch: {}     # run by hand from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install matplotlib
+      - name: Pull SEC filings and rebuild the database
+        env:
+          SEC_USER_AGENT: "hillson hfbhung@gmail.com"
+        run: python update.py | tee run_summary.json
+      - name: Redraw charts
+        run: |
+          python plot.py roadmap
+          python plot.py qubits
+          python plot.py qubits --physical
+          python plot.py runway
+          python plot.py metric revenue --log
+      - name: Commit if anything changed
+        run: |
+          git config user.name "qt-tracker bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A quantum_tracker.db out
+          git diff --cached --quiet || (git commit -m "Weekly SEC update $(date -u +%F)" && git push)

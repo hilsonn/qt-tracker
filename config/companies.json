@@ -1,0 +1,107 @@
+{
+  "_comment": "Companies tracked. coverage=roadmap_only skips financials. roadmap_url can be set to a hosted copy of the JSON (e.g. a raw GitHub URL).",
+  "companies": [
+    {
+      "ticker": "IONQ",
+      "name": "IonQ",
+      "cik": 1824920,
+      "modality": "trapped-ion",
+      "coverage": "financials+roadmap",
+      "filer_type": "domestic",
+      "roadmap_json": "roadmaps/ionq.json",
+      "ir_url": "https://investors.ionq.com/",
+      "roadmap_url": "https://raw.githubusercontent.com/hilsonn/qt-tracker/main/roadmaps/ionq.json"
+    },
+    {
+      "ticker": "QNT",
+      "name": "Quantinuum",
+      "cik": 2110105,
+      "modality": "trapped-ion",
+      "coverage": "financials+roadmap",
+      "filer_type": "domestic",
+      "roadmap_json": "roadmaps/quantinuum.json",
+      "ir_url": "https://ir.quantinuum.com/",
+      "notes": "Dual-class shares: XBRL share counts cover Class A only, so share_count_growth_yoy understates the whole company.",
+      "roadmap_url": "https://raw.githubusercontent.com/hilsonn/qt-tracker/main/roadmaps/quantinuum.json"
+    },
+    {
+      "ticker": "INFQ",
+      "name": "Infleqtion",
+      "cik": 2007825,
+      "modality": "neutral-atom",
+      "coverage": "financials+roadmap",
+      "filer_type": "domestic",
+      "roadmap_json": "roadmaps/infleqtion.json",
+      "ir_url": "https://ir.infleqtion.com/",
+      "notes": "Capex is not tagged in XBRL; take it from the press release.",
+      "roadmap_url": "https://raw.githubusercontent.com/hilsonn/qt-tracker/main/roadmaps/infleqtion.json"
+    },
+    {
+      "ticker": "QBTS",
+      "name": "D-Wave Quantum",
+      "cik": 1907982,
+      "modality": "annealing + superconducting gate-model",
+      "coverage": "financials+roadmap",
+      "filer_type": "domestic",
+      "roadmap_json": "roadmaps/dwave.json",
+      "ir_url": "https://ir.dwavesys.com/",
+      "roadmap_url": "https://raw.githubusercontent.com/hilsonn/qt-tracker/main/roadmaps/dwave.json"
+    },
+    {
+      "ticker": "QUBT",
+      "name": "Quantum Computing Inc",
+      "cik": 1758009,
+      "modality": "photonic (TFLN)",
+      "coverage": "financials+roadmap",
+      "filer_type": "domestic",
+      "roadmap_json": "roadmaps/qci.json",
+      "ir_url": "https://ir.quantumcomputinginc.com/",
+      "roadmap_url": "https://raw.githubusercontent.com/hilsonn/qt-tracker/main/roadmaps/qci.json"
+    },
+    {
+      "ticker": "RGTI",
+      "name": "Rigetti Computing",
+      "cik": 1838359,
+      "modality": "superconducting",
+      "coverage": "financials+roadmap",
+      "filer_type": "domestic",
+      "roadmap_json": "roadmaps/rigetti.json",
+      "ir_url": "https://investors.rigetti.com/",
+      "roadmap_url": "https://raw.githubusercontent.com/hilsonn/qt-tracker/main/roadmaps/rigetti.json"
+    },
+    {
+      "ticker": "XNDU",
+      "name": "Xanadu Quantum Technologies",
+      "cik": 2097163,
+      "modality": "photonic",
+      "coverage": "financials+roadmap",
+      "filer_type": "foreign",
+      "roadmap_json": "roadmaps/xanadu.json",
+      "ir_url": "https://investor.xanadu.ai/",
+      "notes": "Foreign private issuer: quarterly numbers come from 6-K press releases, not XBRL, after Q1 2026.",
+      "roadmap_url": "https://raw.githubusercontent.com/hilsonn/qt-tracker/main/roadmaps/xanadu.json"
+    },
+    {
+      "ticker": "IBM",
+      "name": "IBM (Quantum)",
+      "cik": 51143,
+      "modality": "superconducting",
+      "coverage": "roadmap_only",
+      "filer_type": "domestic",
+      "roadmap_json": "roadmaps/ibm.json",
+      "ir_url": "https://www.ibm.com/quantum/technology#roadmap",
+      "roadmap_url": "https://raw.githubusercontent.com/hilsonn/qt-tracker/main/roadmaps/ibm.json"
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Google Quantum AI",
+      "cik": 1652044,
+      "modality": "superconducting",
+      "coverage": "roadmap_only",
+      "filer_type": "domestic",
+      "roadmap_json": "roadmaps/google.json",
+      "ir_url": "https://quantumai.google/roadmap",
+      "roadmap_url": "https://raw.githubusercontent.com/hilsonn/qt-tracker/main/roadmaps/google.json"
+    }
+  ]
+}

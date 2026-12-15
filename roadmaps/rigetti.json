@@ -1,0 +1,111 @@
+{
+  "company": "Rigetti Computing",
+  "ticker": "RGTI",
+  "modality": "superconducting",
+  "as_of": "2026-12-15",
+  "roadmap_page": null,
+  "milestones": [
+    {
+      "id": "rgti-2026-commerce",
+      "target": "2026",
+      "achieved_on": null,
+      "status": "achieved",
+      "category": "funding",
+      "title": "U.S. Department of Commerce award; government takes minority equity stake",
+      "metrics": {
+        "funding_usd": 100000000.0
+      },
+      "source": "https://quantumzeitgeist.com/rigetti-computing-third-quarter-1-4m/",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2026",
+          "status": "achieved"
+        }
+      ]
+    },
+    {
+      "id": "rgti-2026-108q",
+      "target": "2026-11",
+      "achieved_on": "2026-11",
+      "status": "achieved",
+      "category": "hardware",
+      "title": "108-qubit Cepheus-1 at 99.5% median two-qubit fidelity",
+      "metrics": {
+        "physical_qubits": 108,
+        "two_qubit_fidelity": 0.995
+      },
+      "source": "https://thequantuminsider.com/2026/11/11/rigetti-q3-2026-results-quantum-computing-roadmap/",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2026-11",
+          "status": "achieved"
+        }
+      ]
+    },
+    {
+      "id": "rgti-2026-q4-cdac",
+      "target": "2026-Q4",
+      "achieved_on": null,
+      "status": "planned",
+      "category": "commercial",
+      "title": "C-DAC system acceptance (~$9.1M Q4 revenue needed for FY guide)",
+      "metrics": {
+        "revenue_usd": 9100000.0
+      },
+      "source": "https://fourweekmba.com/ai-rigettis-q3-sales-fell-28-20m-goal-needs-a-9-1m-q4/",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2026-Q4",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "rgti-2028-300q",
+      "target": "2028-06",
+      "achieved_on": null,
+      "status": "planned",
+      "category": "hardware",
+      "title": "300+ qubits, ~99.7% median two-qubit fidelity, <60 ns gates",
+      "metrics": {
+        "physical_qubits": 300,
+        "two_qubit_fidelity": 0.997
+      },
+      "source": "https://finviz.com/news/420518/rigetti-computing-reports-third-quarter-2026-financial-results",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2028-06",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "rgti-1000q",
+      "target": null,
+      "achieved_on": null,
+      "status": "planned",
+      "category": "hardware",
+      "title": "1,000+ qubit system in a single fridge (no date given)",
+      "metrics": {
+        "physical_qubits": 1000
+      },
+      "source": "https://finviz.com/news/420518/rigetti-computing-reports-third-quarter-2026-financial-results",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": null,
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}

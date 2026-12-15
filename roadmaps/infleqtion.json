@@ -1,0 +1,92 @@
+{
+  "company": "Infleqtion",
+  "ticker": "INFQ",
+  "modality": "neutral-atom",
+  "as_of": "2026-12-15",
+  "roadmap_page": null,
+  "milestones": [
+    {
+      "id": "infq-2026-chips",
+      "target": "2026",
+      "achieved_on": null,
+      "status": "achieved",
+      "category": "funding",
+      "title": "$100M CHIPS Act funding secured",
+      "metrics": {
+        "funding_usd": 100000000.0
+      },
+      "source": "https://quartr.com/events/infleqtion-inc-infq-q3-2026_FRNFKGhw",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2026",
+          "status": "achieved"
+        }
+      ]
+    },
+    {
+      "id": "infq-2026-30-logical",
+      "target": "2026",
+      "achieved_on": "2026-11",
+      "status": "achieved",
+      "category": "error_correction",
+      "title": "30 entangled logical qubits on 80 physical qubits (Sqale)",
+      "metrics": {
+        "logical_qubits": 30,
+        "physical_qubits": 80
+      },
+      "source": "https://www.earningswhispers.com/article/INFQ/2611163109",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2026",
+          "status": "achieved"
+        }
+      ]
+    },
+    {
+      "id": "infq-2028-100-logical",
+      "target": "2028",
+      "achieved_on": null,
+      "status": "planned",
+      "category": "error_correction",
+      "title": "100 logical qubits, 1M reliable operations, ~2,000 physical qubits",
+      "metrics": {
+        "logical_qubits": 100,
+        "physical_qubits": 2000,
+        "operations": 1000000.0
+      },
+      "source": "https://www.zacks.com/stock/news/3031121",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2028",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "infq-2030-1000-logical",
+      "target": "2030",
+      "achieved_on": null,
+      "status": "planned",
+      "category": "error_correction",
+      "title": "1,000 logical qubits",
+      "metrics": {
+        "logical_qubits": 1000
+      },
+      "source": "https://quartr.com/events/infleqtion-inc-infq-q3-2026_FRNFKGhw",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2030",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
