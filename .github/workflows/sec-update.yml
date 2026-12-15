@@ -28,6 +28,8 @@ jobs:
           python plot.py qubits --physical
           python plot.py runway
           python plot.py metric revenue --log
+      - name: Generate dashboard
+        run: python interactive.py
       - name: Commit if anything changed
         run: |
           git config user.name "qt-tracker bot"

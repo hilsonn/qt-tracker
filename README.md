@@ -14,6 +14,7 @@ Tracks long-term growth numbers for IONQ, QNT, INFQ, QBTS, QUBT, RGTI and XNDU, 
 | `data/manual/*.json` | Numbers that aren't in SEC XBRL (Xanadu's 6-K quarters, bookings, backlog, guidance, market caps) |
 | `update.py` | Pulls SEC XBRL, rebuilds the facts, applies manual files, validates roadmaps, prints what changed |
 | `plot.py` | Quick charts into `out/` |
+| `interactive.py` | Interactive dashboard `out/dashboard.html`: hover a milestone for detail, click it for its source, filterable milestone table, metric explorer |
 
 ## Run
 
@@ -25,6 +26,8 @@ python plot.py roadmap
 python plot.py qubits            # logical qubits; add --physical
 python plot.py metric revenue --tickers IONQ QNT RGTI --log
 python plot.py runway
+pip install plotly
+python interactive.py         # then open out/dashboard.html in a browser
 ```
 
 ## Database
