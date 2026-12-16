@@ -2,8 +2,8 @@
   "company": "IBM (Quantum)",
   "ticker": "IBM",
   "modality": "superconducting",
-  "as_of": "2026-12-15",
-  "roadmap_page": "https://www.ibm.com/quantum/technology#roadmap",
+  "as_of": "2026-12-16",
+  "roadmap_page": "https://www.ibm.com/quantum/technology",
   "milestones": [
     {
       "id": "ibm-2025-loon",
@@ -13,7 +13,7 @@
       "category": "error_correction",
       "title": "Loon: tests qLDPC architecture components",
       "metrics": {},
-      "source": "https://spectrum.ieee.org/ibm-quantum-error-correction-starling",
+      "source": "https://newsroom.ibm.com/2025-06-10-IBM-Sets-the-Course-to-Build-Worlds-First-Large-Scale,-Fault-Tolerant-Quantum-Computer-at-New-IBM-Quantum-Data-Center",
       "verified": false,
       "history": [
         {
@@ -22,7 +22,8 @@
           "status": "achieved"
         }
       ],
-      "note": "delivery status from memory; confirm"
+      "note": "target year from IBM's June 2025 release; delivery not confirmed on IBM's current pages",
+      "source_type": "company_press_release"
     },
     {
       "id": "ibm-2025-nighthawk",
@@ -30,10 +31,13 @@
       "achieved_on": null,
       "status": "achieved",
       "category": "hardware",
-      "title": "Nighthawk processor",
-      "metrics": {},
-      "source": "https://www.nbcchicago.com/news/business/money-report/ibm-announces-new-quantum-processor-plan-for-starling-supercomputer-by-2029/3764583/?amp=1",
-      "verified": false,
+      "title": "Nighthawk: 120 qubits, 5K operations",
+      "metrics": {
+        "physical_qubits": 120,
+        "operations": 5000
+      },
+      "source": "https://www.ibm.com/downloads/documents/us-en/17f55bddc644e582",
+      "verified": true,
       "history": [
         {
           "recorded": "2026-12-15",
@@ -41,7 +45,8 @@
           "status": "achieved"
         }
       ],
-      "note": "delivery status from memory; confirm"
+      "note": "IBM's technology page lists Nighthawk r2 (120 qubits, 7.5K ops) as a current processor",
+      "source_type": "official_roadmap"
     },
     {
       "id": "ibm-2026-kookaburra",
@@ -59,7 +64,29 @@
           "target": "2026",
           "status": "planned"
         }
-      ]
+      ],
+      "source_type": "company_press_release"
+    },
+    {
+      "id": "ibm-2026-nighthawk-r3",
+      "target": "2026",
+      "achieved_on": null,
+      "status": "planned",
+      "category": "hardware",
+      "title": "Nighthawk r3: 10K operations",
+      "metrics": {
+        "operations": 10000
+      },
+      "source": "https://www.ibm.com/downloads/documents/us-en/17f55bddc644e582",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-16",
+          "target": "2026",
+          "status": "planned"
+        }
+      ],
+      "source_type": "official_roadmap"
     },
     {
       "id": "ibm-2027-cockatoo",
@@ -69,7 +96,7 @@
       "category": "hardware",
       "title": "Cockatoo: two Kookaburra modules linked",
       "metrics": {},
-      "source": "https://www.constellationr.com/node/39439",
+      "source": "https://newsroom.ibm.com/2025-06-10-IBM-Sets-the-Course-to-Build-Worlds-First-Large-Scale,-Fault-Tolerant-Quantum-Computer-at-New-IBM-Quantum-Data-Center",
       "verified": true,
       "history": [
         {
@@ -77,7 +104,30 @@
           "target": "2027",
           "status": "planned"
         }
-      ]
+      ],
+      "source_type": "company_press_release"
+    },
+    {
+      "id": "ibm-2027-nighthawk-r4",
+      "target": "2027",
+      "achieved_on": null,
+      "status": "planned",
+      "category": "hardware",
+      "title": "Nighthawk r4: 15K operations",
+      "metrics": {
+        "operations": 15000
+      },
+      "source": "https://www.ibm.com/downloads/documents/us-en/17f55bddc644e582",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-16",
+          "target": "2027",
+          "status": "planned"
+        }
+      ],
+      "source_type": "official_roadmap",
+      "note": "year label in the roadmap PDF is ambiguous"
     },
     {
       "id": "ibm-2029-starling",
@@ -90,7 +140,7 @@
         "logical_qubits": 200,
         "operations": 100000000.0
       },
-      "source": "https://newsroom.ibm.com/2025-06-10-IBM-Sets-the-Course-to-Build-Worlds-First-Large-Scale,-Fault-Tolerant-Quantum-Computer-at-New-IBM-Quantum-Data-Center",
+      "source": "https://www.ibm.com/quantum/technology",
       "verified": true,
       "history": [
         {
@@ -98,28 +148,42 @@
           "target": "2029",
           "status": "planned"
         }
-      ]
+      ],
+      "source_type": "official_roadmap"
     },
     {
       "id": "ibm-2033-bluejay",
-      "target": "2033",
+      "target": "2035",
       "achieved_on": null,
       "status": "planned",
       "category": "error_correction",
-      "title": "Blue Jay: 2,000 logical qubits, 1B operations",
+      "title": "Blue Jay: 2,000 logical qubits, fault-tolerant",
       "metrics": {
         "logical_qubits": 2000,
-        "operations": 1000000000.0
+        "operations": 10000000000.0
       },
-      "source": "https://www.constellationr.com/node/39439",
-      "verified": true,
+      "source": "https://www.ibm.com/downloads/documents/us-en/17f55bddc644e582",
+      "verified": false,
       "history": [
         {
           "recorded": "2026-12-15",
           "target": "2033",
           "status": "planned"
+        },
+        {
+          "recorded": "2026-12-16",
+          "target": "2035",
+          "status": "planned",
+          "note": "re-sourced to company material"
         }
-      ]
+      ],
+      "source_type": "official_roadmap",
+      "note": "roadmap PDF reads 2035+ and 10B operations; IBM's June 2025 release gave no year and 1B operations. Check the PDF image"
     }
+  ],
+  "official_sources": [
+    "https://www.ibm.com/quantum/technology",
+    "https://www.ibm.com/downloads/documents/us-en/17f55bddc644e582",
+    "https://newsroom.ibm.com/2025-06-10-IBM-Sets-the-Course-to-Build-Worlds-First-Large-Scale,-Fault-Tolerant-Quantum-Computer-at-New-IBM-Quantum-Data-Center"
   ]
 }

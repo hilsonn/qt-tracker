@@ -2,7 +2,7 @@
   "company": "Google Quantum AI",
   "ticker": "GOOGL",
   "modality": "superconducting",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "roadmap_page": "https://quantumai.google/roadmap",
   "milestones": [
     {
@@ -12,8 +12,10 @@
       "status": "achieved",
       "category": "hardware",
       "title": "Milestone 1: beyond-classical computation (Sycamore)",
-      "metrics": {},
-      "source": "https://blog.google/technology/research/google-willow-quantum-chip/?authuser=3",
+      "metrics": {
+        "physical_qubits": 54
+      },
+      "source": "https://quantumai.google/roadmap",
       "verified": true,
       "history": [
         {
@@ -21,18 +23,22 @@
           "target": "2019-10",
           "status": "achieved"
         }
-      ]
+      ],
+      "source_type": "official_roadmap"
     },
     {
       "id": "goog-m2-qec-prototype",
       "target": "2023",
-      "achieved_on": null,
+      "achieved_on": "2023",
       "status": "achieved",
       "category": "error_correction",
-      "title": "Milestone 2: error-correction prototype",
-      "metrics": {},
+      "title": "Milestone 2: quantum error correction",
+      "metrics": {
+        "physical_qubits": 102,
+        "logical_error_rate": 0.01
+      },
       "source": "https://quantumai.google/roadmap",
-      "verified": false,
+      "verified": true,
       "history": [
         {
           "recorded": "2026-12-15",
@@ -40,7 +46,7 @@
           "status": "achieved"
         }
       ],
-      "note": "date from memory; confirm"
+      "source_type": "official_roadmap"
     },
     {
       "id": "goog-willow",
@@ -60,29 +66,36 @@
           "target": "2024-12-09",
           "status": "achieved"
         }
-      ]
+      ],
+      "source_type": "company_press_release"
     },
     {
       "id": "goog-verifiable-advantage",
-      "target": "2025-10",
-      "achieved_on": null,
+      "target": "2025-10-22",
+      "achieved_on": "2025-10-22",
       "status": "achieved",
       "category": "hardware",
-      "title": "First verifiable quantum advantage on Willow (99.88% entangling-gate fidelity)",
+      "title": "Verifiable quantum advantage (Quantum Echoes) on Willow, 99.88% entangling gates",
       "metrics": {
         "physical_qubits": 105,
         "two_qubit_fidelity": 0.9988
       },
       "source": "https://blog.google/technology/research/quantum-hardware-verifiable-advantage/",
-      "verified": false,
+      "verified": true,
       "history": [
         {
           "recorded": "2026-12-15",
           "target": "2025-10",
           "status": "achieved"
+        },
+        {
+          "recorded": "2026-12-16",
+          "target": "2025-10-22",
+          "status": "achieved",
+          "note": "re-sourced to company material"
         }
       ],
-      "note": "month from memory; confirm"
+      "source_type": "company_press_release"
     },
     {
       "id": "goog-m3-long-lived-logical",
@@ -90,19 +103,21 @@
       "achieved_on": null,
       "status": "planned",
       "category": "error_correction",
-      "title": "Milestone 3: long-lived logical qubit (~1e-6 error)",
+      "title": "Milestone 3: long-lived logical qubit (1M steps, <1 error)",
       "metrics": {
+        "physical_qubits": 1000,
         "logical_error_rate": 1e-06
       },
       "source": "https://quantumai.google/roadmap",
-      "verified": false,
+      "verified": true,
       "history": [
         {
           "recorded": "2026-12-15",
           "target": null,
           "status": "planned"
         }
-      ]
+      ],
+      "source_type": "official_roadmap"
     },
     {
       "id": "goog-m4-logical-gate",
@@ -111,16 +126,20 @@
       "status": "planned",
       "category": "error_correction",
       "title": "Milestone 4: logical gate",
-      "metrics": {},
+      "metrics": {
+        "physical_qubits": 10000,
+        "logical_error_rate": 1e-06
+      },
       "source": "https://quantumai.google/roadmap",
-      "verified": false,
+      "verified": true,
       "history": [
         {
           "recorded": "2026-12-15",
           "target": null,
           "status": "planned"
         }
-      ]
+      ],
+      "source_type": "official_roadmap"
     },
     {
       "id": "goog-m5-scale-up",
@@ -128,19 +147,22 @@
       "achieved_on": null,
       "status": "planned",
       "category": "error_correction",
-      "title": "Milestone 5: engineering scale-up (~100 logical qubits)",
+      "title": "Milestone 5: engineering scale-up (100 logical qubits)",
       "metrics": {
-        "logical_qubits": 100
+        "physical_qubits": 100000,
+        "logical_qubits": 100,
+        "logical_error_rate": 1e-06
       },
       "source": "https://quantumai.google/roadmap",
-      "verified": false,
+      "verified": true,
       "history": [
         {
           "recorded": "2026-12-15",
           "target": null,
           "status": "planned"
         }
-      ]
+      ],
+      "source_type": "official_roadmap"
     },
     {
       "id": "goog-m6-large-ec",
@@ -148,19 +170,25 @@
       "achieved_on": null,
       "status": "planned",
       "category": "error_correction",
-      "title": "Milestone 6: large error-corrected quantum computer (~1M physical qubits)",
+      "title": "Milestone 6: large error-corrected quantum computer (1M physical qubits)",
       "metrics": {
-        "physical_qubits": 1000000
+        "physical_qubits": 1000000,
+        "logical_error_rate": 1e-13
       },
       "source": "https://quantumai.google/roadmap",
-      "verified": false,
+      "verified": true,
       "history": [
         {
           "recorded": "2026-12-15",
           "target": null,
           "status": "planned"
         }
-      ]
+      ],
+      "source_type": "official_roadmap"
     }
-  ]
+  ],
+  "official_sources": [
+    "https://quantumai.google/roadmap"
+  ],
+  "roadmap_note": "Google gives no target dates for milestones 3-6"
 }

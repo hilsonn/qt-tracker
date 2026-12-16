@@ -2,7 +2,7 @@
   "company": "Quantum Computing Inc",
   "ticker": "QUBT",
   "modality": "photonic (TFLN)",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "roadmap_page": null,
   "milestones": [
     {
@@ -11,9 +11,9 @@
       "achieved_on": null,
       "status": "achieved",
       "category": "commercial",
-      "title": "Acquired Luminar Semiconductor, NuCrypt, NHanced (~$180M cash)",
+      "title": "Acquired Luminar Semiconductors, NuCrypt, NHanced",
       "metrics": {},
-      "source": "https://www.nasdaq.com/articles/qubt-bets-scale-rising-costs-weigh-profitability",
+      "source": "https://quantumcomputinginc.com/news/press-releases/2026/quantum-computing-inc.-reports-third-quarter-2026-financial-results",
       "verified": true,
       "history": [
         {
@@ -21,7 +21,8 @@
           "target": "2026-H1",
           "status": "achieved"
         }
-      ]
+      ],
+      "source_type": "company_press_release"
     },
     {
       "id": "qubt-2026-q4-dirac3s",
@@ -39,7 +40,9 @@
           "target": "2026-Q4",
           "status": "planned"
         }
-      ]
+      ],
+      "source_type": "third_party",
+      "note": "said on the Q3 earnings call; not in the press release"
     },
     {
       "id": "qubt-fab2",
@@ -57,7 +60,14 @@
           "target": null,
           "status": "planned"
         }
-      ]
+      ],
+      "source_type": "third_party",
+      "note": "said on the Q3 earnings call; not in the press release"
     }
-  ]
+  ],
+  "official_sources": [
+    "https://quantumcomputinginc.com/investor-relations",
+    "https://quantumcomputinginc.com/news/press-releases/2026/quantum-computing-inc.-reports-third-quarter-2026-financial-results"
+  ],
+  "roadmap_note": "QCi publishes no roadmap page or investor deck; milestones come from releases and earnings calls"
 }

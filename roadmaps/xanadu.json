@@ -2,9 +2,47 @@
   "company": "Xanadu Quantum Technologies",
   "ticker": "XNDU",
   "modality": "photonic",
-  "as_of": "2026-12-15",
-  "roadmap_page": null,
+  "as_of": "2026-12-16",
+  "roadmap_page": "https://www.xanadu.ai/roadmap/",
   "milestones": [
+    {
+      "id": "xndu-2025-aurora",
+      "target": "2025",
+      "achieved_on": "2025",
+      "status": "achieved",
+      "category": "hardware",
+      "title": "Aurora: first modular, networked photonic quantum computer",
+      "metrics": {},
+      "source": "https://www.xanadu.ai/roadmap/",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-16",
+          "target": "2025",
+          "status": "achieved"
+        }
+      ],
+      "source_type": "official_roadmap"
+    },
+    {
+      "id": "xndu-2025-gkp-chip",
+      "target": "2025",
+      "achieved_on": "2025",
+      "status": "achieved",
+      "category": "error_correction",
+      "title": "Loss-resistant chip: first on-chip photonic GKP qubit",
+      "metrics": {},
+      "source": "https://www.xanadu.ai/roadmap/",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-16",
+          "target": "2025",
+          "status": "achieved"
+        }
+      ],
+      "source_type": "official_roadmap"
+    },
     {
       "id": "xndu-2026-listing",
       "target": "2026-Q1",
@@ -21,7 +59,8 @@
           "target": "2026-Q1",
           "status": "achieved"
         }
-      ]
+      ],
+      "source_type": "third_party"
     },
     {
       "id": "xndu-2026-equity-line",
@@ -41,7 +80,8 @@
           "target": "2026-05",
           "status": "achieved"
         }
-      ]
+      ],
+      "source_type": "third_party"
     },
     {
       "id": "xndu-2026-sovereign",
@@ -61,7 +101,48 @@
           "target": "2026-11",
           "status": "achieved"
         }
-      ]
+      ],
+      "source_type": "third_party"
+    },
+    {
+      "id": "xndu-2027-qubit-factory",
+      "target": "2027",
+      "achieved_on": null,
+      "status": "planned",
+      "category": "manufacturing",
+      "title": "Qubit Factory built",
+      "metrics": {},
+      "source": "https://www.xanadu.ai/roadmap/Xanadu-Technology-Roadmap-2026-08.pdf",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-16",
+          "target": "2027",
+          "status": "planned"
+        }
+      ],
+      "source_type": "official_roadmap",
+      "note": "roadmap PDF timeline: 2026-2027"
+    },
+    {
+      "id": "xndu-2029-fault-tolerance",
+      "target": "2029",
+      "achieved_on": null,
+      "status": "planned",
+      "category": "error_correction",
+      "title": "Fault tolerance",
+      "metrics": {},
+      "source": "https://www.xanadu.ai/roadmap/Xanadu-Technology-Roadmap-2026-08.pdf",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-16",
+          "target": "2029",
+          "status": "planned"
+        }
+      ],
+      "source_type": "official_roadmap",
+      "note": "roadmap PDF timeline: 2028-2029"
     },
     {
       "id": "xndu-2030-qdc",
@@ -69,9 +150,9 @@
       "achieved_on": null,
       "status": "planned",
       "category": "hardware",
-      "title": "Quantum data center (company says 2029-2030)",
+      "title": "Quantum data center operational",
       "metrics": {},
-      "source": "https://finance.yahoo.com/sectors/technology/articles/xanadu-revenue-climbs-4x-quantum-152853198.html",
+      "source": "https://www.xanadu.ai/roadmap/Xanadu-Technology-Roadmap-2026-08.pdf",
       "verified": true,
       "history": [
         {
@@ -79,7 +160,34 @@
           "target": "2030",
           "status": "planned"
         }
-      ]
+      ],
+      "source_type": "official_roadmap",
+      "note": "roadmap PDF timeline: 2029-2030; key loss indicator target 1.0x by 2030 (24.1x at start of 2026)"
+    },
+    {
+      "id": "xndu-2031-1000-logical",
+      "target": "2031",
+      "achieved_on": null,
+      "status": "planned",
+      "category": "error_correction",
+      "title": "1,000+ logical qubits",
+      "metrics": {
+        "logical_qubits": 1000
+      },
+      "source": "https://www.xanadu.ai/roadmap/",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-16",
+          "target": "2031",
+          "status": "planned"
+        }
+      ],
+      "source_type": "official_roadmap"
     }
+  ],
+  "official_sources": [
+    "https://www.xanadu.ai/roadmap/",
+    "https://www.xanadu.ai/roadmap/Xanadu-Technology-Roadmap-2026-08.pdf"
   ]
 }

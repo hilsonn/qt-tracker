@@ -15,6 +15,7 @@ Roadmap file shape (roadmaps/<company>.json):
       "title": "10,000 physical qubits on a single chip",
       "metrics": {"physical_qubits": 10000},  # any of METRIC_KEYS below, numbers only
       "source": "https://...",
+      "source_type": "official_roadmap",      # official_roadmap | investor_presentation | company_press_release | sec_filing | third_party
       "verified": true,                       # false = not yet checked against a primary source
       "history": [{"recorded": "2026-12-15", "target": "2027", "status": "planned"}]
     }
@@ -29,6 +30,7 @@ import re
 from pathlib import Path
 
 STATUSES = {"planned", "achieved", "slipped", "dropped"}
+SOURCE_TYPES = {"official_roadmap", "investor_presentation", "company_press_release", "sec_filing", "third_party"}
 CATEGORIES = {"hardware", "error_correction", "product", "commercial", "manufacturing", "funding"}
 METRIC_KEYS = {
     "physical_qubits", "logical_qubits", "two_qubit_fidelity", "logical_fidelity",
@@ -86,6 +88,10 @@ def validate(doc: dict, today: dt.date) -> tuple[list[str], list[str]]:
         seen.add(mid)
         if m.get("status") not in STATUSES:
             errors.append(f"{mid}: status {m.get('status')!r}")
+        if m.get("source_type") not in SOURCE_TYPES:
+            errors.append(f"{mid}: source_type {m.get('source_type')!r}")
+        elif m["source_type"] == "third_party":
+            notices.append(f"{doc.get('ticker')} {mid}: third-party source; replace with the company's own release or remove")
         if m.get("category") not in CATEGORIES:
             errors.append(f"{mid}: category {m.get('category')!r}")
         for k, v in (m.get("metrics") or {}).items():

@@ -11,7 +11,12 @@ To keep the two jobs from conflicting, they touch different files: Actions commi
 2. For any company whose `changes` show a new quarter, or any company with filer_type `foreign` (Xanadu), search for that quarter's press release and add what XBRL lacks to a new `data/manual/<today>.json`: Xanadu's revenue, operating income, net income, operating cash flow, capex, cash, R&D; plus bookings, backlog, RPO and capex wherever the company reports them outside XBRL. Every fact needs `source_ref` (the URL) and `filed`.
 3. Record any new or changed revenue guidance in the same file's `guidance` list, with its issue date.
 4. Add a `market` snapshot for each of the seven tickers (price, market cap, basis, source URL). For QNT, use market cap across all share classes.
-5. Roadmaps: for each `roadmaps/*.json`, search for news since its `as_of` date.
+5. Roadmaps: go to each company's own website, not a search engine. Start from the URLs in the file's `official_sources` and `roadmap_page`, then look through the site's sections such as Technology, Roadmap, Company, Investors / Investor Relations (events and presentations, news and press releases). Check what is new since the file's `as_of` date:
+   - the roadmap page or roadmap PDF (re-read it in full: a changed number or year is a change);
+   - the latest investor presentation (each quarter's earnings deck, any investor day);
+   - press releases on the company's own news or investor-relations page.
+   If a newer roadmap PDF or deck replaces one in `official_sources`, swap the link.
+   Every milestone needs `source_type`, ranked: `official_roadmap` > `investor_presentation` > `company_press_release` > `sec_filing`. Never add or change a milestone from third-party coverage; it rarely has anything the company hasn't published. Items still marked `third_party`: find the company's own release and re-source them, or remove them if the company never published it.
    - A milestone that happened: `status: achieved`, set `achieved_on`, append to `history`.
    - A target that moved: change `target` and append `{"recorded": today, "target": new, "status": ...}` to `history`. Never delete history.
    - A planned milestone past its target with no news: leave it planned; it shows in `roadmap_notices`.

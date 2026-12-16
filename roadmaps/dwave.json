@@ -2,7 +2,7 @@
   "company": "D-Wave Quantum",
   "ticker": "QBTS",
   "modality": "annealing + superconducting gate-model",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "roadmap_page": "https://www.dwavequantum.com/solutions-and-products/systems/gate-model-quantum-computing/",
   "milestones": [
     {
@@ -11,17 +11,47 @@
       "achieved_on": null,
       "status": "achieved",
       "category": "product",
-      "title": "Advantage2 annealing system generally available",
-      "metrics": {},
-      "source": "https://www.nextplatform.com/compute/2025/04/01/d-wave-pushes-back-at-critics-shows-off-aggressive-quantum-roadmap/1650724",
-      "verified": false,
+      "title": "Advantage2 annealing system (4,500 qubits)",
+      "metrics": {
+        "physical_qubits": 4500
+      },
+      "source": "https://ir.dwavequantum.com/static-files/27c4ae4a-4368-442b-83e7-d1779781ab95",
+      "verified": true,
       "history": [
         {
           "recorded": "2026-12-15",
           "target": "2025",
           "status": "achieved"
         }
-      ]
+      ],
+      "source_type": "investor_presentation"
+    },
+    {
+      "id": "qbts-2026-gate-initial",
+      "target": "2026",
+      "achieved_on": "2026",
+      "status": "achieved",
+      "category": "error_correction",
+      "title": "DR 17: 17 physical qubits, logical error 2x lower than physical",
+      "metrics": {
+        "physical_qubits": 17
+      },
+      "source": "https://www.dwavequantum.com/solutions-and-products/systems/gate-model-quantum-computing/",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-15",
+          "target": "2026",
+          "status": "planned"
+        },
+        {
+          "recorded": "2026-12-16",
+          "target": "2026",
+          "status": "achieved",
+          "note": "re-sourced to company material"
+        }
+      ],
+      "source_type": "official_roadmap"
     },
     {
       "id": "qbts-2026-chips",
@@ -41,27 +71,8 @@
           "target": "2026-11",
           "status": "achieved"
         }
-      ]
-    },
-    {
-      "id": "qbts-2026-gate-initial",
-      "target": "2026",
-      "achieved_on": null,
-      "status": "planned",
-      "category": "hardware",
-      "title": "Initial gate-model system: 17 physical qubits, 2x logical error reduction",
-      "metrics": {
-        "physical_qubits": 17
-      },
-      "source": "https://quantumcomputingreport.com/?p=42472",
-      "verified": true,
-      "history": [
-        {
-          "recorded": "2026-12-15",
-          "target": "2026",
-          "status": "planned"
-        }
-      ]
+      ],
+      "source_type": "third_party"
     },
     {
       "id": "qbts-2026-q4-fau",
@@ -81,7 +92,9 @@
           "target": "2026-Q4",
           "status": "planned"
         }
-      ]
+      ],
+      "source_type": "third_party",
+      "note": "from earnings-call coverage"
     },
     {
       "id": "qbts-2027-49q",
@@ -89,11 +102,11 @@
       "achieved_on": null,
       "status": "planned",
       "category": "error_correction",
-      "title": "49 physical qubits, 20x logical error reduction",
+      "title": "DR 49: 49 physical qubits, 20x error reduction",
       "metrics": {
         "physical_qubits": 49
       },
-      "source": "https://quantumcomputingreport.com/?p=42472",
+      "source": "https://www.dwavequantum.com/solutions-and-products/systems/gate-model-quantum-computing/",
       "verified": true,
       "history": [
         {
@@ -101,7 +114,8 @@
           "target": "2027",
           "status": "planned"
         }
-      ]
+      ],
+      "source_type": "official_roadmap"
     },
     {
       "id": "qbts-2028-181q",
@@ -109,11 +123,11 @@
       "achieved_on": null,
       "status": "planned",
       "category": "error_correction",
-      "title": "181 physical qubits",
+      "title": "DR 181: 181 physical qubits, 2,000x error reduction",
       "metrics": {
         "physical_qubits": 181
       },
-      "source": "https://quantumcomputingreport.com/?p=42472",
+      "source": "https://www.dwavequantum.com/solutions-and-products/systems/gate-model-quantum-computing/",
       "verified": true,
       "history": [
         {
@@ -121,7 +135,72 @@
           "target": "2028",
           "status": "planned"
         }
-      ]
+      ],
+      "source_type": "official_roadmap"
+    },
+    {
+      "id": "qbts-2029-20k-anneal",
+      "target": "2029",
+      "achieved_on": null,
+      "status": "planned",
+      "category": "hardware",
+      "title": "Annealing: 20,000-qubit system",
+      "metrics": {
+        "physical_qubits": 20000
+      },
+      "source": "https://ir.dwavequantum.com/static-files/27c4ae4a-4368-442b-83e7-d1779781ab95",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-16",
+          "target": "2029",
+          "status": "planned"
+        }
+      ],
+      "source_type": "investor_presentation",
+      "note": "Q3 2026 deck, annealing scaling roadmap"
+    },
+    {
+      "id": "qbts-2030-10-logical",
+      "target": "2030",
+      "achieved_on": null,
+      "status": "planned",
+      "category": "error_correction",
+      "title": "10 logical qubits: first fault-tolerant algorithms",
+      "metrics": {
+        "logical_qubits": 10
+      },
+      "source": "https://www.dwavequantum.com/solutions-and-products/systems/gate-model-quantum-computing/",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-16",
+          "target": "2030",
+          "status": "planned"
+        }
+      ],
+      "source_type": "official_roadmap"
+    },
+    {
+      "id": "qbts-2031-100k-anneal",
+      "target": "2031",
+      "achieved_on": null,
+      "status": "planned",
+      "category": "hardware",
+      "title": "Annealing: Advantage3, 100,000 qubits",
+      "metrics": {
+        "physical_qubits": 100000
+      },
+      "source": "https://ir.dwavequantum.com/static-files/27c4ae4a-4368-442b-83e7-d1779781ab95",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-16",
+          "target": "2031",
+          "status": "planned"
+        }
+      ],
+      "source_type": "investor_presentation"
     },
     {
       "id": "qbts-2032-100-logical",
@@ -134,7 +213,7 @@
         "logical_qubits": 100,
         "operations": 1000000.0
       },
-      "source": "https://www.hpcwire.com/off-the-wire/d-wave-unveils-gate-model-roadmap-targeting-100-logical-qubits-by-2032/",
+      "source": "https://www.dwavequantum.com/solutions-and-products/systems/gate-model-quantum-computing/",
       "verified": true,
       "history": [
         {
@@ -142,7 +221,12 @@
           "target": "2032",
           "status": "planned"
         }
-      ]
+      ],
+      "source_type": "official_roadmap"
     }
+  ],
+  "official_sources": [
+    "https://www.dwavequantum.com/solutions-and-products/systems/gate-model-quantum-computing/",
+    "https://ir.dwavequantum.com/static-files/27c4ae4a-4368-442b-83e7-d1779781ab95"
   ]
 }

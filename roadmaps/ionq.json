@@ -2,7 +2,7 @@
   "company": "IonQ",
   "ticker": "IONQ",
   "modality": "trapped-ion",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "roadmap_page": "https://ionq.com/roadmap",
   "milestones": [
     {
@@ -24,7 +24,8 @@
           "status": "achieved"
         }
       ],
-      "note": "Q3 2026 results cite global Tempo deployments"
+      "note": "Q3 2026 results cite global Tempo deployments",
+      "source_type": "company_press_release"
     },
     {
       "id": "ionq-2026-256-demo",
@@ -32,11 +33,14 @@
       "achieved_on": null,
       "status": "planned",
       "category": "hardware",
-      "title": "Demonstrate a 256-qubit device with electronic qubit control",
+      "title": "100-256+ physical qubits, 12 logical qubits, 99.99% fidelity",
       "metrics": {
-        "physical_qubits": 256
+        "physical_qubits": 256,
+        "logical_qubits": 12,
+        "two_qubit_fidelity": 0.9999,
+        "logical_error_rate": 1e-07
       },
-      "source": "https://www.nasdaq.com/articles/ionqs-quantum-roadmap-and-foundry-strategy-through-2030",
+      "source": "https://ionq.com/roadmap",
       "verified": true,
       "history": [
         {
@@ -44,7 +48,9 @@
           "target": "2026",
           "status": "planned"
         }
-      ]
+      ],
+      "source_type": "official_roadmap",
+      "note": "Investor Day (Sep 2026) shows Superion 256 at prototype stage, production not yet begun"
     },
     {
       "id": "ionq-2027-superion-deliveries",
@@ -64,7 +70,9 @@
           "target": "2027",
           "status": "planned"
         }
-      ]
+      ],
+      "source_type": "company_press_release",
+      "note": "republished company press release; Investor Day deck gives no delivery date"
     },
     {
       "id": "ionq-2027-10k-chip",
@@ -72,9 +80,12 @@
       "achieved_on": null,
       "status": "planned",
       "category": "hardware",
-      "title": "10,000 physical qubits on a single chip",
+      "title": "10,000 physical qubits, 800 logical qubits",
       "metrics": {
-        "physical_qubits": 10000
+        "physical_qubits": 10000,
+        "logical_qubits": 800,
+        "two_qubit_fidelity": 0.9999,
+        "logical_error_rate": 1e-07
       },
       "source": "https://ionq.com/roadmap",
       "verified": true,
@@ -84,7 +95,8 @@
           "target": "2027",
           "status": "planned"
         }
-      ]
+      ],
+      "source_type": "official_roadmap"
     },
     {
       "id": "ionq-2028-module",
@@ -92,13 +104,15 @@
       "achieved_on": null,
       "status": "planned",
       "category": "error_correction",
-      "title": "Two-chip module, ~20,000 physical and ~1,600 logical qubits",
+      "title": "20,000 physical qubits, 1,600 logical qubits",
       "metrics": {
         "physical_qubits": 20000,
-        "logical_qubits": 1600
+        "logical_qubits": 1600,
+        "two_qubit_fidelity": 0.9999,
+        "logical_error_rate": 1e-07
       },
-      "source": "https://postquantum.com/quantum-computing-companies/ionq/",
-      "verified": false,
+      "source": "https://ionq.com/roadmap",
+      "verified": true,
       "history": [
         {
           "recorded": "2026-12-15",
@@ -106,7 +120,30 @@
           "status": "planned"
         }
       ],
-      "note": "secondary source; confirm on ionq.com/roadmap"
+      "source_type": "official_roadmap"
+    },
+    {
+      "id": "ionq-2029-200k",
+      "target": "2029",
+      "achieved_on": null,
+      "status": "planned",
+      "category": "error_correction",
+      "title": "200,000 physical qubits, 8,000 logical qubits, photonic interconnect",
+      "metrics": {
+        "physical_qubits": 200000,
+        "logical_qubits": 8000,
+        "logical_error_rate": 1e-12
+      },
+      "source": "https://ionq.com/roadmap",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-16",
+          "target": "2029",
+          "status": "planned"
+        }
+      ],
+      "source_type": "official_roadmap"
     },
     {
       "id": "ionq-2030-2m",
@@ -114,10 +151,11 @@
       "achieved_on": null,
       "status": "planned",
       "category": "error_correction",
-      "title": "2,000,000 physical and 80,000 logical qubits",
+      "title": "2,000,000 physical qubits, 80,000 logical qubits",
       "metrics": {
         "physical_qubits": 2000000,
-        "logical_qubits": 80000
+        "logical_qubits": 80000,
+        "logical_error_rate": 1e-12
       },
       "source": "https://ionq.com/roadmap",
       "verified": true,
@@ -127,7 +165,12 @@
           "target": "2030",
           "status": "planned"
         }
-      ]
+      ],
+      "source_type": "official_roadmap"
     }
+  ],
+  "official_sources": [
+    "https://ionq.com/roadmap",
+    "https://ionq.com/investor-day-2026"
   ]
 }

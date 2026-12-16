@@ -81,7 +81,8 @@ def hover_of(d: dict, m: dict) -> str:
     if m.get("note"):
         lines.append(f"Note: {e(m['note'])}")
     if m.get("source"):
-        lines.append(f"<i>Click to open source ({e(m['source'].split('/')[2])})</i>")
+        st = (m.get("source_type") or "unknown").replace("_", " ")
+        lines.append(f"<i>Source: {e(st)}, {e(m['source'].split('/')[2])} (click to open)</i>")
     return "<br>".join(lines)
 
 
@@ -236,9 +237,10 @@ def milestone_table(docs: list[dict]) -> str:
                 f"<td>{e(m['status'])}{'' if m.get('verified', True) else ' <span class=uv>unverified</span>'}</td>"
                 f"<td>{e(m['category'].replace('_', ' '))}</td><td>{e(m['title'])}"
                 f"{'<div class=note>' + e(m['note']) + '</div>' if m.get('note') else ''}</td>"
-                f"<td>{e(metrics)}</td><td>{e(hist) if len(m.get('history', [])) > 1 else ''}</td><td>{src}</td></tr>"))
+                f"<td>{e(metrics)}</td><td>{e(hist) if len(m.get('history', [])) > 1 else ''}</td>"
+                f"<td class='src-{e(m.get('source_type') or 'unknown')}'>{e((m.get('source_type') or 'unknown').replace('_', ' '))}<br>{src}</td></tr>"))
     body = "\n".join(r for _, r in sorted(rows, key=lambda r: r[0]))
-    return ("<div class='tbl'><input id='q' placeholder='Filter milestones (company, word, year, status)…' "
+    return ("<div class='tbl'><input id='q' placeholder='Filter milestones (company, word, year, status, official roadmap, third party)…' "
             "oninput='filt()'><table id='ms'><thead><tr><th>Company</th><th>When</th><th>Status</th><th>Category</th>"
             "<th>Milestone</th><th>Metrics</th><th>Target history</th><th>Source</th></tr></thead><tbody>"
             f"{body}</tbody></table></div>")
@@ -254,7 +256,7 @@ PAGE = """<!doctype html><html><head><meta charset="utf-8"><title>Quantum tracke
  table{{border-collapse:collapse;width:100%;font-size:13px}} th,td{{text-align:left;padding:6px 8px;border-bottom:1px solid #eee;vertical-align:top}}
  th{{background:#fafafa;position:sticky;top:0}} tr.st-achieved td:nth-child(3){{font-weight:600}}
  tr.st-slipped td:nth-child(3){{color:#d1495b;font-weight:600}} .uv{{font-size:11px;color:#b36b00;border:1px solid #e9c98d;border-radius:4px;padding:0 4px}}
- .note{{color:#777;font-size:12px;margin-top:2px}} tr.flash{{background:#fff6d6}}
+ .note{{color:#777;font-size:12px;margin-top:2px}} td.src-third_party{{color:#b36b00}} tr.flash{{background:#fff6d6}}
 </style></head><body>
 <h1>Quantum tracker</h1><div class="sub">Built {built} from quantum_tracker.db and roadmaps/*.json</div>
 {sections}

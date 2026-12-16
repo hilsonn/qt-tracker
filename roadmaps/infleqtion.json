@@ -2,9 +2,32 @@
   "company": "Infleqtion",
   "ticker": "INFQ",
   "modality": "neutral-atom",
-  "as_of": "2026-12-15",
-  "roadmap_page": null,
+  "as_of": "2026-12-16",
+  "roadmap_page": "https://infleqtion.com/roadmap/",
   "milestones": [
+    {
+      "id": "infq-2024-error-detection",
+      "target": "2024",
+      "achieved_on": "2024",
+      "status": "achieved",
+      "category": "error_correction",
+      "title": "Error detection: 2 logical qubits, 99.73% gates",
+      "metrics": {
+        "logical_qubits": 2,
+        "physical_qubits": 1600,
+        "two_qubit_fidelity": 0.9973
+      },
+      "source": "https://infleqtion.com/roadmap/",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-16",
+          "target": "2024",
+          "status": "achieved"
+        }
+      ],
+      "source_type": "official_roadmap"
+    },
     {
       "id": "infq-2026-chips",
       "target": "2026",
@@ -23,7 +46,9 @@
           "target": "2026",
           "status": "achieved"
         }
-      ]
+      ],
+      "source_type": "third_party",
+      "note": "from earnings-call coverage; confirm in a company release"
     },
     {
       "id": "infq-2026-30-logical",
@@ -31,12 +56,13 @@
       "achieved_on": "2026-11",
       "status": "achieved",
       "category": "error_correction",
-      "title": "30 entangled logical qubits on 80 physical qubits (Sqale)",
+      "title": "Error correction: 30 logical qubits, 99.90% gates",
       "metrics": {
         "logical_qubits": 30,
-        "physical_qubits": 80
+        "physical_qubits": 80,
+        "two_qubit_fidelity": 0.999
       },
-      "source": "https://www.earningswhispers.com/article/INFQ/2611163109",
+      "source": "https://infleqtion.com/roadmap/",
       "verified": true,
       "history": [
         {
@@ -44,7 +70,9 @@
           "target": "2026",
           "status": "achieved"
         }
-      ]
+      ],
+      "source_type": "official_roadmap",
+      "note": "roadmap card says 4,000 physical qubits; the demonstration used 80"
     },
     {
       "id": "infq-2028-100-logical",
@@ -52,13 +80,13 @@
       "achieved_on": null,
       "status": "planned",
       "category": "error_correction",
-      "title": "100 logical qubits, 1M reliable operations, ~2,000 physical qubits",
+      "title": "Infleqtion Point: 100 logical qubits, 99.95% gates",
       "metrics": {
         "logical_qubits": 100,
-        "physical_qubits": 2000,
-        "operations": 1000000.0
+        "physical_qubits": 10000,
+        "two_qubit_fidelity": 0.9995
       },
-      "source": "https://www.zacks.com/stock/news/3031121",
+      "source": "https://infleqtion.com/roadmap/",
       "verified": true,
       "history": [
         {
@@ -66,7 +94,8 @@
           "target": "2028",
           "status": "planned"
         }
-      ]
+      ],
+      "source_type": "official_roadmap"
     },
     {
       "id": "infq-2030-1000-logical",
@@ -74,11 +103,13 @@
       "achieved_on": null,
       "status": "planned",
       "category": "error_correction",
-      "title": "1,000 logical qubits",
+      "title": "Utility scale: 1,000 logical qubits, 99.99% gates",
       "metrics": {
-        "logical_qubits": 1000
+        "logical_qubits": 1000,
+        "physical_qubits": 100000,
+        "two_qubit_fidelity": 0.9999
       },
-      "source": "https://quartr.com/events/infleqtion-inc-infq-q3-2026_FRNFKGhw",
+      "source": "https://infleqtion.com/roadmap/",
       "verified": true,
       "history": [
         {
@@ -86,7 +117,11 @@
           "target": "2030",
           "status": "planned"
         }
-      ]
+      ],
+      "source_type": "official_roadmap"
     }
+  ],
+  "official_sources": [
+    "https://infleqtion.com/roadmap/"
   ]
 }

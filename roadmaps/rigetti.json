@@ -2,8 +2,8 @@
   "company": "Rigetti Computing",
   "ticker": "RGTI",
   "modality": "superconducting",
-  "as_of": "2026-12-15",
-  "roadmap_page": null,
+  "as_of": "2026-12-16",
+  "roadmap_page": "https://investors.rigetti.com/static-files/efe1b3f4-ae39-4cf4-b50d-f5b42b176f45",
   "milestones": [
     {
       "id": "rgti-2026-commerce",
@@ -23,7 +23,8 @@
           "target": "2026",
           "status": "achieved"
         }
-      ]
+      ],
+      "source_type": "third_party"
     },
     {
       "id": "rgti-2026-108q",
@@ -31,12 +32,12 @@
       "achieved_on": "2026-11",
       "status": "achieved",
       "category": "hardware",
-      "title": "108-qubit Cepheus-1 at 99.5% median two-qubit fidelity",
+      "title": "Cepheus-1 108Q: 99.5% median 2Q fidelity, 64 ns gates",
       "metrics": {
         "physical_qubits": 108,
         "two_qubit_fidelity": 0.995
       },
-      "source": "https://thequantuminsider.com/2026/11/11/rigetti-q3-2026-results-quantum-computing-roadmap/",
+      "source": "https://investors.rigetti.com/static-files/efe1b3f4-ae39-4cf4-b50d-f5b42b176f45",
       "verified": true,
       "history": [
         {
@@ -44,7 +45,8 @@
           "target": "2026-11",
           "status": "achieved"
         }
-      ]
+      ],
+      "source_type": "investor_presentation"
     },
     {
       "id": "rgti-2026-q4-cdac",
@@ -64,7 +66,9 @@
           "target": "2026-Q4",
           "status": "planned"
         }
-      ]
+      ],
+      "source_type": "third_party",
+      "note": "guidance condition from earnings coverage"
     },
     {
       "id": "rgti-2028-300q",
@@ -72,12 +76,12 @@
       "achieved_on": null,
       "status": "planned",
       "category": "hardware",
-      "title": "300+ qubits, ~99.7% median two-qubit fidelity, <60 ns gates",
+      "title": "300+ qubits, 99.7% median 2Q fidelity, <60 ns gates",
       "metrics": {
         "physical_qubits": 300,
         "two_qubit_fidelity": 0.997
       },
-      "source": "https://finviz.com/news/420518/rigetti-computing-reports-third-quarter-2026-financial-results",
+      "source": "https://investors.rigetti.com/static-files/efe1b3f4-ae39-4cf4-b50d-f5b42b176f45",
       "verified": true,
       "history": [
         {
@@ -85,7 +89,9 @@
           "target": "2028-06",
           "status": "planned"
         }
-      ]
+      ],
+      "source_type": "investor_presentation",
+      "note": "Nov 2026 deck, slide 25: 'anticipated by mid 2028'"
     },
     {
       "id": "rgti-1000q",
@@ -93,11 +99,12 @@
       "achieved_on": null,
       "status": "planned",
       "category": "hardware",
-      "title": "1,000+ qubit system in a single fridge (no date given)",
+      "title": "1,000+ qubits, 99.9% median 2Q fidelity, <50 ns gates (no date given)",
       "metrics": {
-        "physical_qubits": 1000
+        "physical_qubits": 1000,
+        "two_qubit_fidelity": 0.999
       },
-      "source": "https://finviz.com/news/420518/rigetti-computing-reports-third-quarter-2026-financial-results",
+      "source": "https://investors.rigetti.com/static-files/efe1b3f4-ae39-4cf4-b50d-f5b42b176f45",
       "verified": true,
       "history": [
         {
@@ -105,7 +112,12 @@
           "target": null,
           "status": "planned"
         }
-      ]
+      ],
+      "source_type": "investor_presentation"
     }
+  ],
+  "official_sources": [
+    "https://investors.rigetti.com/",
+    "https://investors.rigetti.com/static-files/efe1b3f4-ae39-4cf4-b50d-f5b42b176f45"
   ]
 }

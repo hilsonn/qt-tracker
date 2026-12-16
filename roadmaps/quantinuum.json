@@ -2,27 +2,57 @@
   "company": "Quantinuum",
   "ticker": "QNT",
   "modality": "trapped-ion",
-  "as_of": "2026-12-15",
-  "roadmap_page": null,
+  "as_of": "2026-12-16",
+  "roadmap_page": "https://www.quantinuum.com/company/roadmaps",
   "milestones": [
     {
       "id": "qnt-2025-helios",
-      "target": "2025-11",
+      "target": "2025",
       "achieved_on": null,
       "status": "achieved",
       "category": "hardware",
-      "title": "Helios system launched",
-      "metrics": {},
-      "source": "https://quantumcomputingreport.com/quantinuum-reports-q3-2026-results-revenue-soars-233-to-9-1m-full-year-outlook-raised-and-back-to-back-logical-fidelity-records/",
-      "verified": false,
+      "title": "Helios commercial system shipped (98 physical qubits)",
+      "metrics": {
+        "physical_qubits": 98
+      },
+      "source": "https://ir.quantinuum.com/static-files/8811fab6-01a9-4edc-bc1d-d0b5c2985767",
+      "verified": true,
       "history": [
         {
           "recorded": "2026-12-15",
           "target": "2025-11",
           "status": "achieved"
+        },
+        {
+          "recorded": "2026-12-16",
+          "target": "2025",
+          "status": "achieved",
+          "note": "re-sourced to company material"
         }
       ],
-      "note": "launch month from memory; confirm"
+      "source_type": "investor_presentation"
+    },
+    {
+      "id": "qnt-2026-48-logical",
+      "target": "2026",
+      "achieved_on": "2026",
+      "status": "achieved",
+      "category": "error_correction",
+      "title": "48 logical qubits encoded on 98 physical qubits (Helios)",
+      "metrics": {
+        "logical_qubits": 48,
+        "physical_qubits": 98
+      },
+      "source": "https://ir.quantinuum.com/static-files/8811fab6-01a9-4edc-bc1d-d0b5c2985767",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-16",
+          "target": "2026",
+          "status": "achieved"
+        }
+      ],
+      "source_type": "investor_presentation"
     },
     {
       "id": "qnt-2026-logical-fidelity",
@@ -34,7 +64,7 @@
       "metrics": {
         "logical_fidelity": 0.999995
       },
-      "source": "https://www.kosmo.com.my/?p=1036563",
+      "source": "https://ir.quantinuum.com/static-files/8811fab6-01a9-4edc-bc1d-d0b5c2985767",
       "verified": true,
       "history": [
         {
@@ -42,7 +72,8 @@
           "target": "2026-10",
           "status": "achieved"
         }
-      ]
+      ],
+      "source_type": "investor_presentation"
     },
     {
       "id": "qnt-2026-realtime-decoding",
@@ -53,14 +84,16 @@
       "title": "Real-time error correction demonstrated on Helios",
       "metrics": {},
       "source": "https://www.fool.com/coverage/market-movers/2026/12/04/why-quantinuum-stock-surged-65-this-week/",
-      "verified": true,
+      "verified": false,
       "history": [
         {
           "recorded": "2026-12-15",
           "target": "2026-12",
           "status": "achieved"
         }
-      ]
+      ],
+      "source_type": "third_party",
+      "note": "from market coverage; Q3 deck cites an Oct 19, 2026 error-correction record and fault-tolerant ops in Nexus (Sep 2026)"
     },
     {
       "id": "qnt-2027-sol-assembly",
@@ -68,9 +101,9 @@
       "achieved_on": null,
       "status": "planned",
       "category": "hardware",
-      "title": "Sol integration and assembly",
+      "title": "Sol integration and assembly begins (control-system validation done)",
       "metrics": {},
-      "source": "https://www.kosmo.com.my/?p=1036563",
+      "source": "https://ir.quantinuum.com/static-files/8811fab6-01a9-4edc-bc1d-d0b5c2985767",
       "verified": true,
       "history": [
         {
@@ -78,28 +111,38 @@
           "target": "2027-Q1",
           "status": "planned"
         }
-      ]
+      ],
+      "source_type": "investor_presentation"
     },
     {
       "id": "qnt-2027-sol",
-      "target": "2027-H2",
+      "target": "2027",
       "achieved_on": null,
       "status": "planned",
       "category": "error_correction",
-      "title": "Sol: toward 100 logical qubits at 1e-5 logical error rate",
+      "title": "Sol: 192 physical qubits, 100s of logical qubits",
       "metrics": {
+        "physical_qubits": 192,
         "logical_qubits": 100,
         "logical_error_rate": 1e-05
       },
-      "source": "https://www.kosmo.com.my/?p=1036563",
+      "source": "https://www.quantinuum.com/company/roadmaps",
       "verified": true,
       "history": [
         {
           "recorded": "2026-12-15",
           "target": "2027-H2",
           "status": "planned"
+        },
+        {
+          "recorded": "2026-12-16",
+          "target": "2027",
+          "status": "planned",
+          "note": "re-sourced to company material"
         }
-      ]
+      ],
+      "source_type": "official_roadmap",
+      "note": "year from roadmap page; numbers from Q3 2026 deck table (2027 column), logical error 1e-5 to 1e-10"
     },
     {
       "id": "qnt-2029-apollo",
@@ -107,9 +150,11 @@
       "achieved_on": null,
       "status": "planned",
       "category": "error_correction",
-      "title": "Apollo: universal, fully fault-tolerant system",
-      "metrics": {},
-      "source": "https://www.kosmo.com.my/?p=1036563",
+      "title": "Apollo: universal, fully fault-tolerant (1,000s of physical qubits)",
+      "metrics": {
+        "physical_qubits": 1000
+      },
+      "source": "https://www.quantinuum.com/company/roadmaps",
       "verified": true,
       "history": [
         {
@@ -117,7 +162,34 @@
           "target": "2029",
           "status": "planned"
         }
-      ]
+      ],
+      "source_type": "official_roadmap"
+    },
+    {
+      "id": "qnt-2030-lumos",
+      "target": "2030",
+      "achieved_on": null,
+      "status": "planned",
+      "category": "hardware",
+      "title": "Lumos: >1,000,000 physical qubits (2030s)",
+      "metrics": {
+        "physical_qubits": 1000000
+      },
+      "source": "https://ir.quantinuum.com/static-files/8811fab6-01a9-4edc-bc1d-d0b5c2985767",
+      "verified": true,
+      "history": [
+        {
+          "recorded": "2026-12-16",
+          "target": "2030",
+          "status": "planned"
+        }
+      ],
+      "source_type": "investor_presentation",
+      "note": "deck says 2030+ / 2030s; no specs beyond qubit scale"
     }
+  ],
+  "official_sources": [
+    "https://www.quantinuum.com/company/roadmaps",
+    "https://ir.quantinuum.com/static-files/8811fab6-01a9-4edc-bc1d-d0b5c2985767"
   ]
 }
